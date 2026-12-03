@@ -1,0 +1,16 @@
+name = "aoc2026"
+version = "0.1.0"
+defaultTargets = ["aoc"]
+
+[[lean_lib]]
+name = "Learn"
+
+[[lean_lib]]
+name = "day1"
+
+[[lean_lib]]
+name = "day2"
+
+[[lean_exe]]
+name = "aoc"
+root = "Main"
