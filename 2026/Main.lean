@@ -1,5 +1,6 @@
 import day1.Day01
 import day2.Day02
+import day3.Day03
 
 private def formatAnswer (label : String) (ans : Option Nat) : String :=
   match ans with
@@ -20,6 +21,7 @@ def main (args : List String) : IO Unit := do
   match args with
   | ["1"] => runDay 1 "day1/input.txt" Day01.solvePart1 Day01.solvePart2
   | ["2"] => runDay 2 "day2/input.txt" Day02.solvePart1 Day02.solvePart2
+  | ["3"] => runDay 3 "day3/input.txt" Day03.solvePart1 Day03.solvePart2
   | []    =>
     IO.println "Usage: lake exe aoc <day>"
     IO.println "Example: lake exe aoc 1"

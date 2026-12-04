@@ -11,6 +11,9 @@ name = "day1"
 [[lean_lib]]
 name = "day2"
 
+[[lean_lib]]
+name = "day3"
+
 [[lean_exe]]
 name = "aoc"
 root = "Main"
